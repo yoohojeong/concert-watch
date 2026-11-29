@@ -552,10 +552,9 @@
   "instagram_seen": {},
   "last_api_check": "2026-11-29T18:38:53+09:00",
   "last_api_errors": [],
-  "last_checked": "2026-11-29T19:34:50+09:00",
+  "last_checked": "2026-11-29T20:30:01+09:00",
   "last_errors": [
-    "공식 사이트 http://www.hyukoh.com/(SourceError)",
-    "멜론티켓(HTTPError)"
+    "공식 사이트 http://www.hyukoh.com/(SourceError)"
   ],
   "melon_last_id": 13413,
   "page_seen": {
@@ -849,7 +848,8 @@
       "open_at": "2026-12-01T11:00:00+00:00"
     },
     "melon:13379|day|일반 예매|2026-12-01T11:00:00+00:00": {
-      "open_at": "2026-12-01T11:00:00+00:00"
+      "open_at": "2026-12-01T11:00:00+00:00",
+      "push": "scheduled"
     }
   },
   "remote_nonces": [
