@@ -609,13 +609,12 @@
     }
   },
   "instagram_seen": {},
-  "last_api_check": "2026-11-30T17:03:22+09:00",
+  "last_api_check": "2026-11-30T20:46:58+09:00",
   "last_api_errors": [],
-  "last_checked": "2026-11-30T19:50:59+09:00",
+  "last_checked": "2026-11-30T20:46:58+09:00",
   "last_errors": [
     "공식 사이트 http://www.hyukoh.com/(SourceError)",
-    "멜론티켓(HTTPError)",
-    "예스24(ConnectTimeout)"
+    "멜론티켓(HTTPError)"
   ],
   "melon_last_id": 13421,
   "page_seen": {
@@ -910,6 +909,7 @@
       "push": "scheduled"
     },
     "melon:13379|day|일반 예매|2026-12-01T11:00:00+00:00": {
+      "mail": "none",
       "open_at": "2026-12-01T11:00:00+00:00",
       "push": "scheduled"
     }
@@ -1051,6 +1051,7 @@
     18904,
     18905,
     18906,
-    18907
+    18907,
+    18908
   ]
 }
