@@ -613,7 +613,7 @@
   "last_api_errors": [
     "KOPIS(ConnectTimeout)"
   ],
-  "last_checked": "2026-11-30T14:16:41+09:00",
+  "last_checked": "2026-11-30T15:12:10+09:00",
   "last_errors": [
     "KOPIS(ConnectTimeout)",
     "공식 사이트 http://www.hyukoh.com/(SourceError)",
@@ -1050,6 +1050,8 @@
     18900,
     18903,
     18904,
-    18905
+    18905,
+    18906,
+    18907
   ]
 }
