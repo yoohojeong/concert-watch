@@ -611,9 +611,10 @@
   "instagram_seen": {},
   "last_api_check": "2026-11-30T09:37:54+09:00",
   "last_api_errors": [],
-  "last_checked": "2026-11-30T10:33:29+09:00",
+  "last_checked": "2026-11-30T11:28:47+09:00",
   "last_errors": [
-    "공식 사이트 http://www.hyukoh.com/(SourceError)"
+    "공식 사이트 http://www.hyukoh.com/(SourceError)",
+    "멜론티켓(HTTPError)"
   ],
   "melon_last_id": 13413,
   "page_seen": {
@@ -640,6 +641,15 @@
     ],
     "https://oasisinet.com/": [
       "436c08137919ba2f",
+      "34c808d0a63f277e",
+      "55de88709232ec03",
+      "7a5ee4290bc9fc5b",
+      "8fa41d59c259d95c",
+      "712f55c8b89864b6",
+      "8670cb1f9e9406f8",
+      "65c821a596ceec1c",
+      "5552fd312f05d9aa",
+      "967649ba116568fa",
       "b66806f4d55c4a9e",
       "cbe648909034c062",
       "d5244a331aad290f",
@@ -710,8 +720,12 @@
       "48adc90b2695de2c",
       "e4a264eb2ce1b971",
       "e0d73143de80d17e",
+      "bce06414177f72ab",
+      "d6981f74767d6c63",
       "c29220f9585cc461",
       "a35b29c64c5ce3d2",
+      "9db108ba6b7f6571",
+      "a55a275aa676930d",
       "994578e03d1b2fac",
       "d612d68f92d35f87",
       "b68b84274d99a1f9",
@@ -724,20 +738,7 @@
       "255b9ed7adb67017",
       "1f6b80998614c85c",
       "d188cc75875c9eb7",
-      "f13bffb6db37fc57",
-      "34c808d0a63f277e",
-      "55de88709232ec03",
-      "7a5ee4290bc9fc5b",
-      "8fa41d59c259d95c",
-      "712f55c8b89864b6",
-      "8670cb1f9e9406f8",
-      "65c821a596ceec1c",
-      "5552fd312f05d9aa",
-      "967649ba116568fa",
-      "bce06414177f72ab",
-      "d6981f74767d6c63",
-      "9db108ba6b7f6571",
-      "a55a275aa676930d"
+      "f13bffb6db37fc57"
     ],
     "news:빅뱅": [
       "edc085a90e27e0b3",
