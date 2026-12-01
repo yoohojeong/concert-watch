@@ -609,11 +609,11 @@
     }
   },
   "instagram_seen": {},
-  "last_api_check": "2026-12-01T19:06:32+09:00",
+  "last_api_check": "2026-12-01T22:50:02+09:00",
   "last_api_errors": [
     "KOPIS(ConnectTimeout)"
   ],
-  "last_checked": "2026-12-01T21:53:36+09:00",
+  "last_checked": "2026-12-01T22:50:02+09:00",
   "last_errors": [
     "KOPIS(ConnectTimeout)",
     "공식 사이트 http://www.hyukoh.com/(SourceError)",
@@ -691,9 +691,8 @@
       "08e149daab97167b",
       "ab9dcd4a0295bd5e",
       "85ff4aec914eaa0b",
-      "f43490c8e07ab399",
-      "69bd4ef9fbd0894a",
       "74ca35807909c7c1",
+      "69bd4ef9fbd0894a",
       "61773614a2854044",
       "15ae60c0c77fc6ad",
       "bec5adfabe857fec",
@@ -741,7 +740,8 @@
       "255b9ed7adb67017",
       "1f6b80998614c85c",
       "d188cc75875c9eb7",
-      "f13bffb6db37fc57"
+      "f13bffb6db37fc57",
+      "f43490c8e07ab399"
     ],
     "news:빅뱅": [
       "edc085a90e27e0b3",
