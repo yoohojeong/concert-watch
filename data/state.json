@@ -609,11 +609,11 @@
     }
   },
   "instagram_seen": {},
-  "last_api_check": "2026-12-01T15:23:04+09:00",
+  "last_api_check": "2026-12-01T19:06:32+09:00",
   "last_api_errors": [
     "KOPIS(ConnectTimeout)"
   ],
-  "last_checked": "2026-12-01T18:11:17+09:00",
+  "last_checked": "2026-12-01T19:06:32+09:00",
   "last_errors": [
     "KOPIS(ConnectTimeout)",
     "공식 사이트 http://www.hyukoh.com/(SourceError)"
