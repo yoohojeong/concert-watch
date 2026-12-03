@@ -613,13 +613,12 @@
   "last_api_errors": [
     "KOPIS(ConnectTimeout)"
   ],
-  "last_checked": "2026-12-03T12:10:33+09:00",
+  "last_checked": "2026-12-03T13:06:27+09:00",
   "last_errors": [
     "KOPIS(ConnectTimeout)",
-    "공식 사이트 http://www.hyukoh.com/(SourceError)",
-    "멜론티켓(HTTPError)"
+    "공식 사이트 http://www.hyukoh.com/(SourceError)"
   ],
-  "melon_last_id": 13438,
+  "melon_last_id": 13440,
   "page_seen": {
     "http://www.hyukoh.com/": [
       "0a4470d64e9d3259",
