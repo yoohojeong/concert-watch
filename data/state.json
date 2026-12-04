@@ -611,7 +611,7 @@
   "instagram_seen": {},
   "last_api_check": "2026-12-04T13:23:02+09:00",
   "last_api_errors": [],
-  "last_checked": "2026-12-04T14:18:49+09:00",
+  "last_checked": "2026-12-04T15:14:26+09:00",
   "last_errors": [
     "공식 사이트 http://www.hyukoh.com/(SourceError)"
   ],
@@ -1081,6 +1081,7 @@
     18937,
     18938,
     18940,
-    18941
+    18941,
+    18939
   ]
 }
