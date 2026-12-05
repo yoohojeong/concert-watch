@@ -463,6 +463,65 @@
       "url": "https://www.ticketmaster.ca/hyukoh-33-tour-toronto-ontario-04-07-2027/event/1000655EC2EDA195",
       "venue": "The Danforth Music Hall"
     },
+    "tm:G5dzZ_3lwZpdp": {
+      "artist": "Oasis",
+      "city": "Manchester",
+      "country": "GB",
+      "end": "2027-06-04",
+      "first_seen": "2026-12-06T02:44:28+09:00",
+      "key": "tm:G5dzZ_3lwZpdp",
+      "sale_start": "",
+      "sale_times": [
+        {
+          "at": "2026-09-25T08:00:00Z",
+          "label": "선예매(Friday 09:00 Onsale)"
+        },
+        {
+          "at": "2026-09-25T12:00:00Z",
+          "label": "선예매(Friday 13:00 Onsale)"
+        },
+        {
+          "at": "2026-09-25T16:00:00Z",
+          "label": "선예매(Friday 17:00 Onsale)"
+        },
+        {
+          "at": "2026-09-26T08:00:00Z",
+          "label": "선예매(Saturday 09:00 Onsale)"
+        },
+        {
+          "at": "2026-09-26T12:00:00Z",
+          "label": "선예매(Saturday 13:00 Onsale)"
+        },
+        {
+          "at": "2026-09-26T16:00:00Z",
+          "label": "선예매(Saturday 17:00 Onsale)"
+        },
+        {
+          "at": "2026-09-27T08:00:00Z",
+          "label": "선예매(Sunday 09:00 Onsale)"
+        },
+        {
+          "at": "2026-09-27T12:00:00Z",
+          "label": "선예매(Sunday 13:00 Onsale)"
+        },
+        {
+          "at": "2026-09-27T16:00:00Z",
+          "label": "선예매(Sunday 17:00 Onsale)"
+        }
+      ],
+      "source": "ticketmaster",
+      "start": "2027-06-04",
+      "ticket_links": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketmaster.co.uk/oasis-live-27-manchester-04-06-2027/event/3E00652AF20160D6"
+        }
+      ],
+      "time": "17:00",
+      "title": "Oasis Live '27",
+      "url": "https://www.ticketmaster.co.uk/oasis-live-27-manchester-04-06-2027/event/3E00652AF20160D6",
+      "venue": "Etihad Stadium"
+    },
     "tm:Z7r9jZ1AAAPu9": {
       "artist": "혁오",
       "city": "San Francisco",
@@ -609,9 +668,9 @@
     }
   },
   "instagram_seen": {},
-  "last_api_check": "2026-12-05T22:58:15+09:00",
+  "last_api_check": "2026-12-06T02:44:28+09:00",
   "last_api_errors": [],
-  "last_checked": "2026-12-06T01:45:25+09:00",
+  "last_checked": "2026-12-06T02:44:28+09:00",
   "last_errors": [
     "공식 사이트 http://www.hyukoh.com/(SourceError)"
   ],
