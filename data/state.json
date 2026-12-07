@@ -670,11 +670,11 @@
   "instagram_seen": {},
   "last_api_check": "2026-12-07T12:10:47+09:00",
   "last_api_errors": [],
-  "last_checked": "2026-12-07T13:07:00+09:00",
+  "last_checked": "2026-12-07T14:02:24+09:00",
   "last_errors": [
     "공식 사이트 http://www.hyukoh.com/(SourceError)"
   ],
-  "melon_last_id": 13453,
+  "melon_last_id": 13454,
   "page_seen": {
     "http://www.hyukoh.com/": [
       "0a4470d64e9d3259",
@@ -1144,6 +1144,10 @@
     18939,
     18942,
     18943,
-    18944
+    18944,
+    18945,
+    18946,
+    18947,
+    18948
   ]
 }
