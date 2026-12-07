@@ -463,6 +463,65 @@
       "url": "https://www.ticketmaster.ca/hyukoh-33-tour-toronto-ontario-04-07-2027/event/1000655EC2EDA195",
       "venue": "The Danforth Music Hall"
     },
+    "tm:G5dzZ_3lMyJ87": {
+      "artist": "Oasis",
+      "city": "Manchester",
+      "country": "GB",
+      "end": "2027-06-06",
+      "first_seen": "2026-12-08T03:05:04+09:00",
+      "key": "tm:G5dzZ_3lMyJ87",
+      "sale_start": "",
+      "sale_times": [
+        {
+          "at": "2026-09-25T08:00:00Z",
+          "label": "선예매(Friday 09:00 Onsale)"
+        },
+        {
+          "at": "2026-09-25T12:00:00Z",
+          "label": "선예매(Friday 13:00 Onsale)"
+        },
+        {
+          "at": "2026-09-25T16:00:00Z",
+          "label": "선예매(Friday 17:00 Onsale)"
+        },
+        {
+          "at": "2026-09-26T08:00:00Z",
+          "label": "선예매(Saturday 09:00 Onsale)"
+        },
+        {
+          "at": "2026-09-26T12:00:00Z",
+          "label": "선예매(Saturday 13:00 Onsale)"
+        },
+        {
+          "at": "2026-09-26T16:00:00Z",
+          "label": "선예매(Saturday 17:00 Onsale)"
+        },
+        {
+          "at": "2026-09-27T08:00:00Z",
+          "label": "선예매(Sunday 09:00 Onsale)"
+        },
+        {
+          "at": "2026-09-27T12:00:00Z",
+          "label": "선예매(Sunday 13:00 Onsale)"
+        },
+        {
+          "at": "2026-09-27T16:00:00Z",
+          "label": "선예매(Sunday 17:00 Onsale)"
+        }
+      ],
+      "source": "ticketmaster",
+      "start": "2027-06-06",
+      "ticket_links": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketmaster.co.uk/oasis-live-27-manchester-06-06-2027/event/3E00652AF7E66404"
+        }
+      ],
+      "time": "17:00",
+      "title": "Oasis Live '27",
+      "url": "https://www.ticketmaster.co.uk/oasis-live-27-manchester-06-06-2027/event/3E00652AF7E66404",
+      "venue": "Etihad Stadium"
+    },
     "tm:G5dzZ_3lwZpdp": {
       "artist": "Oasis",
       "city": "Manchester",
@@ -668,11 +727,12 @@
     }
   },
   "instagram_seen": {},
-  "last_api_check": "2026-12-07T23:19:59+09:00",
+  "last_api_check": "2026-12-08T03:05:04+09:00",
   "last_api_errors": [],
-  "last_checked": "2026-12-08T02:09:24+09:00",
+  "last_checked": "2026-12-08T03:05:04+09:00",
   "last_errors": [
-    "공식 사이트 http://www.hyukoh.com/(SourceError)"
+    "공식 사이트 http://www.hyukoh.com/(SourceError)",
+    "멜론티켓(HTTPError)"
   ],
   "melon_last_id": 13457,
   "page_seen": {
