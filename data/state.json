@@ -727,9 +727,9 @@
     }
   },
   "instagram_seen": {},
-  "last_api_check": "2026-12-08T16:32:28+09:00",
+  "last_api_check": "2026-12-08T20:15:49+09:00",
   "last_api_errors": [],
-  "last_checked": "2026-12-08T19:20:27+09:00",
+  "last_checked": "2026-12-08T20:15:49+09:00",
   "last_errors": [
     "공식 사이트 http://www.hyukoh.com/(SourceError)"
   ],
@@ -1020,17 +1020,7 @@
       "f2224a91aa514a2b"
     ]
   },
-  "reminders": {
-    "melon:13379|10min|일반 예매|2026-12-01T11:00:00+00:00": {
-      "open_at": "2026-12-01T11:00:00+00:00",
-      "push": "scheduled"
-    },
-    "melon:13379|day|일반 예매|2026-12-01T11:00:00+00:00": {
-      "mail": "none",
-      "open_at": "2026-12-01T11:00:00+00:00",
-      "push": "scheduled"
-    }
-  },
+  "reminders": {},
   "remote_nonces": [
     "0a580ee95c65840c380235de",
     "0c63047b7499bb15c0b56a10",
