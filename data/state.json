@@ -640,6 +640,65 @@
       "url": "https://www.ticketmaster.co.uk/oasis-live-27-manchester-11-06-2027/event/3E00652AFD3A6770",
       "venue": "Etihad Stadium"
     },
+    "tm:G5dzZ_3lXmU-J": {
+      "artist": "Oasis",
+      "city": "Manchester",
+      "country": "GB",
+      "end": "2027-06-12",
+      "first_seen": "2026-12-14T02:37:03+09:00",
+      "key": "tm:G5dzZ_3lXmU-J",
+      "sale_start": "",
+      "sale_times": [
+        {
+          "at": "2026-09-25T08:00:00Z",
+          "label": "선예매(Friday 09:00 Onsale)"
+        },
+        {
+          "at": "2026-09-25T12:00:00Z",
+          "label": "선예매(Friday 13:00 Onsale)"
+        },
+        {
+          "at": "2026-09-25T16:00:00Z",
+          "label": "선예매(Friday 17:00 Onsale)"
+        },
+        {
+          "at": "2026-09-26T08:00:00Z",
+          "label": "선예매(Saturday 09:00 Onsale)"
+        },
+        {
+          "at": "2026-09-26T12:00:00Z",
+          "label": "선예매(Saturday 13:00 Onsale)"
+        },
+        {
+          "at": "2026-09-26T16:00:00Z",
+          "label": "선예매(Saturday 17:00 Onsale)"
+        },
+        {
+          "at": "2026-09-27T08:00:00Z",
+          "label": "선예매(Sunday 09:00 Onsale)"
+        },
+        {
+          "at": "2026-09-27T12:00:00Z",
+          "label": "선예매(Sunday 13:00 Onsale)"
+        },
+        {
+          "at": "2026-09-27T16:00:00Z",
+          "label": "선예매(Sunday 17:00 Onsale)"
+        }
+      ],
+      "source": "ticketmaster",
+      "start": "2027-06-12",
+      "ticket_links": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketmaster.co.uk/oasis-live-27-manchester-12-06-2027/event/3E00652AFEBB6866"
+        }
+      ],
+      "time": "17:00",
+      "title": "Oasis Live '27",
+      "url": "https://www.ticketmaster.co.uk/oasis-live-27-manchester-12-06-2027/event/3E00652AFEBB6866",
+      "venue": "Etihad Stadium"
+    },
     "tm:G5dzZ_3lwZpdp": {
       "artist": "Oasis",
       "city": "Manchester",
@@ -845,9 +904,9 @@
     }
   },
   "instagram_seen": {},
-  "last_api_check": "2026-12-13T22:54:42+09:00",
+  "last_api_check": "2026-12-14T02:37:03+09:00",
   "last_api_errors": [],
-  "last_checked": "2026-12-14T01:41:22+09:00",
+  "last_checked": "2026-12-14T02:37:03+09:00",
   "last_errors": [
     "공식 사이트 http://www.hyukoh.com/(SourceError)",
     "멜론티켓(HTTPError)"
