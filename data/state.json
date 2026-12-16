@@ -844,6 +844,33 @@
       "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAPu9",
       "venue": "The Regency Ballroom"
     },
+    "tm:Z7r9jZ1AAkkP4": {
+      "artist": "혁오",
+      "city": "Los Angeles",
+      "country": "US",
+      "end": "2027-03-27",
+      "first_seen": "2026-12-17T03:54:31+09:00",
+      "key": "tm:Z7r9jZ1AAkkP4",
+      "sale_start": "1900-01-01T18:00:00Z",
+      "sale_times": [
+        {
+          "at": "1900-01-01T18:00:00Z",
+          "label": "일반 예매"
+        }
+      ],
+      "source": "ticketmaster",
+      "start": "2027-03-27",
+      "ticket_links": [
+        {
+          "name": "Ticketmaster",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkkP4"
+        }
+      ],
+      "time": "20:00",
+      "title": "HYUKOH {33} Tour",
+      "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkkP4",
+      "venue": "The Novo by Microsoft"
+    },
     "tm:Z8ymWIMJlyZgcZ7aFd": {
       "artist": "빅뱅",
       "city": "",
@@ -963,12 +990,11 @@
     }
   },
   "instagram_seen": {},
-  "last_api_check": "2026-12-17T00:09:31+09:00",
+  "last_api_check": "2026-12-17T03:54:31+09:00",
   "last_api_errors": [],
-  "last_checked": "2026-12-17T02:57:35+09:00",
+  "last_checked": "2026-12-17T03:54:31+09:00",
   "last_errors": [
-    "공식 사이트 http://www.hyukoh.com/(SourceError)",
-    "멜론티켓(HTTPError)"
+    "공식 사이트 http://www.hyukoh.com/(SourceError)"
   ],
   "melon_last_id": 13515,
   "page_seen": {
