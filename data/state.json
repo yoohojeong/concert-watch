@@ -1355,12 +1355,12 @@
   "last_api_errors": [
     "KOPIS(ConnectTimeout)"
   ],
-  "last_checked": "2026-12-29T17:52:42+09:00",
+  "last_checked": "2026-12-29T18:49:48+09:00",
   "last_errors": [
     "KOPIS(ConnectTimeout)",
     "공식 사이트 http://www.hyukoh.com/(SourceError)"
   ],
-  "melon_last_id": 13566,
+  "melon_last_id": 13567,
   "page_seen": {
     "http://www.hyukoh.com/": [
       "0a4470d64e9d3259",
@@ -1922,6 +1922,7 @@
     19045,
     19046,
     19047,
-    19034
+    19034,
+    19048
   ]
 }
