@@ -1353,10 +1353,9 @@
   "instagram_seen": {},
   "last_api_check": "2026-12-31T04:59:13+09:00",
   "last_api_errors": [],
-  "last_checked": "2026-12-31T04:59:13+09:00",
+  "last_checked": "2026-12-31T05:55:55+09:00",
   "last_errors": [
-    "공식 사이트 http://www.hyukoh.com/(SourceError)",
-    "멜론티켓(ConnectTimeout)"
+    "공식 사이트 http://www.hyukoh.com/(SourceError)"
   ],
   "melon_last_id": 13577,
   "page_seen": {
